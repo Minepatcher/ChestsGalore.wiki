@@ -1,107 +1,38 @@
+## Basic Chests
+| Chest  | Recipe | Salvageable |
+| :---: | :---: | :---: |
+| ![Copper Chest](https://static.wikia.nocookie.net/core-keeper/images/e/e7/Copper_Chest.png/revision/latest/scale-to-width-down/32 "Copper Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Copper Bars](https://static.wikia.nocookie.net/core-keeper/images/f/f1/Copper_Bar.png/revision/latest/scale-to-width-down/32 "Copper Bars")</td></tr><tr><td>5</td><td>![Wood](https://static.wikia.nocookie.net/core-keeper/images/d/df/Wood.png/revision/latest/scale-to-width-down/32 "Wood")</td></tr></tbody></table> | ✅ |
+| ![Iron Chest](https://static.wikia.nocookie.net/core-keeper/images/1/10/Iron_Chest.png/revision/latest/scale-to-width-down/32 "Iron Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Iron Bars](https://static.wikia.nocookie.net/core-keeper/images/6/6c/Iron_Bar.png/revision/latest/scale-to-width-down/32 "Iron Bars")</td></tr><tr><td>5</td><td>![Wood](https://static.wikia.nocookie.net/core-keeper/images/d/df/Wood.png/revision/latest/scale-to-width-down/32 "Wood")</td></tr></tbody></table> | ✅ |
+| ![Scarlet Chest](https://static.wikia.nocookie.net/core-keeper/images/e/e4/Scarlet_Chest.png/revision/latest/scale-to-width-down/32 "Scarlet Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Scarlet Bars](https://static.wikia.nocookie.net/core-keeper/images/d/d6/Scarlet_Bar.png/revision/latest/scale-to-width-down/32 "Scarlet Bars")</td></tr><tr><td>5</td><td>![Wood](https://static.wikia.nocookie.net/core-keeper/images/d/df/Wood.png/revision/latest/scale-to-width-down/32 "Wood")</td></tr></tbody></table> | ✅ |
+| ![Octarine Chest](https://static.wikia.nocookie.net/core-keeper/images/7/77/Octarine_Chest.png/revision/latest/scale-to-width-down/32 "Octarine Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Octarine Bars](https://static.wikia.nocookie.net/core-keeper/images/f/fa/Octarine_Bar.png/revision/latest/scale-to-width-down/32 "Octarine Bars")</td></tr><tr><td>5</td><td>![Coral Wood](https://static.wikia.nocookie.net/core-keeper/images/b/bd/Coral_Wood.png/revision/latest/scale-to-width-down/32 "Coral Wood")</td></tr></tbody></table> | ✅ |
+| ![Galaxite Chest](https://static.wikia.nocookie.net/core-keeper/images/7/7b/Galaxite_Chest.png/revision/latest/scale-to-width-down/32 "Galaxite Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Galaxite Bars](https://static.wikia.nocookie.net/core-keeper/images/0/01/Galaxite_Bar.png/revision/latest/scale-to-width-down/32 "Galaxite Bars")</td></tr><tr><td>5</td><td>![Coral Wood](https://static.wikia.nocookie.net/core-keeper/images/b/bd/Coral_Wood.png/revision/latest/scale-to-width-down/32 "Coral Wood")</td></tr></tbody></table> | ✅ |
+| ![Solarite Chest](https://static.wikia.nocookie.net/core-keeper/images/e/e4/Solarite_Chest.png/revision/latest/scale-to-width-down/32 "Solarite Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Solarite Bars](https://static.wikia.nocookie.net/core-keeper/images/6/63/Solarite_Bar.png/revision/latest/scale-to-width-down/32 "Solarite Bars")</td></tr><tr><td>5</td><td>![Gleam Wood](https://static.wikia.nocookie.net/core-keeper/images/a/a4/Gleam_Wood.png/revision/latest/scale-to-width-down/32 "Gleam Wood")</td></tr></tbody></table> | ✅ |
+
+
+## Advanced Chests
+| Chest  | Recipe | Salvageable |
+| :---: | :---: | :---: |
+| ![Ancient Chest](https://static.wikia.nocookie.net/core-keeper/images/b/b8/Ancient_Chest.png/revision/latest/scale-to-width-down/32 "Ancient Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>3</td><td>![Metropolis Blocks](https://static.wikia.nocookie.net/core-keeper/images/d/d1/Metropolis_Block.png/revision/latest/scale-to-width-down/32 "Metropolis Blocks")</td></tr><tr><td>2</td><td>![Iron Bars](https://static.wikia.nocookie.net/core-keeper/images/6/6c/Iron_Bar.png/revision/latest/scale-to-width-down/32 "Iron Bars")</td></tr><tr><td>1</td><td>![Ancient Gemstone](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstone")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></td></tr></tbody></table> | ✅ |
+| ![Golden Ancient Chest](https://static.wikia.nocookie.net/core-keeper/images/a/a6/Golden_Ancient_Chest.png/revision/latest/scale-to-width-down/32 "Golden Ancient Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>3</td><td>![Desert Temple Blocks](https://static.wikia.nocookie.net/core-keeper/images/a/a7/Desert_Temple_Block.png/revision/latest/scale-to-width-down/32 "Desert Temple Blocks")</td></tr><tr><td>2</td><td>![Gold Bars](https://static.wikia.nocookie.net/core-keeper/images/4/4e/Gold_Bar.png/revision/latest/scale-to-width-down/32 "Gold Bars")</td></tr><tr><td>1</td><td>![Ancient Gemstone](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstone")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></td></tr></tbody></table> | ✅ |
+| ![Alien Tech Chest](https://static.wikia.nocookie.net/core-keeper/images/0/00/Alien_Tech_Chest.png/revision/latest/scale-to-width-down/32 "Alien Tech Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>3</td><td>![Alien Tech Blocks](https://static.wikia.nocookie.net/core-keeper/images/e/e6/Alien_Tech_Block.png/revision/latest/scale-to-width-down/32 "Alien Tech Blocks")</td></tr><tr><td>2</td><td>![Pandorium Bars](https://static.wikia.nocookie.net/core-keeper/images/7/73/Pandorium_Bar.png/revision/latest/scale-to-width-down/32 "Pandorium Bars")</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></td></tr></tbody></table> | ✅ |
+| ![Cultist Chest](https://static.wikia.nocookie.net/core-keeper/images/9/95/Cultist_Chest.png/revision/latest/scale-to-width-down/32 "Cultist Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>2</td><td>![Fossil Blocks](https://static.wikia.nocookie.net/core-keeper/images/7/77/Fossil_Block.png/revision/latest/scale-to-width-down/32 "Fossil Blocks")</td></tr><tr><td>5</td><td>![Pandorium Bars](https://static.wikia.nocookie.net/core-keeper/images/7/73/Pandorium_Bar.png/revision/latest/scale-to-width-down/32 "Pandorium Bars")</td></tr><tr><td>1</td><td>![Ancient Gemstone](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstone")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></td></tr></tbody></table> | ✅ |
+
+## Special Chests
+| Chest  | Recipe | Salvageable |
+| :---: | :---: | :---: |
+| ![Larva Hive Chest](https://static.wikia.nocookie.net/core-keeper/images/a/af/Larva_Hive_Chest.png/revision/latest/scale-to-width-down/32 "Larva Hive Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Larva Hive Blocks](https://static.wikia.nocookie.net/core-keeper/images/5/54/Larva_Hive_Block.png/revision/latest/scale-to-width-down/32 "Larva Hive Blocks")</td></tr><tr><td>2</td><td>![Fibers](https://static.wikia.nocookie.net/core-keeper/images/4/45/Fiber.png/revision/latest/scale-to-width-down/32 "Fibers")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+| ![Mold Covered Chest](https://static.wikia.nocookie.net/core-keeper/images/1/1c/Mold_Covered_Chest.png/revision/latest/scale-to-width-down/32 "Mold Covered Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Mold Blocks](https://static.wikia.nocookie.net/core-keeper/images/0/0f/Mold_Block.png/revision/latest/scale-to-width-down/32 "Mold Blocks")</td></tr><tr><td>2</td><td>![Mold Vessels](https://static.wikia.nocookie.net/core-keeper/images/2/2d/Mold_Vessel.png/revision/latest/scale-to-width-down/32 "Mold Vessels")</td><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+| ![Seashell Chest](https://static.wikia.nocookie.net/core-keeper/images/9/9f/Seashell_Chest.png/revision/latest/scale-to-width-down/32 "Seashell Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>2</td><td>![Beach Blocks](https://static.wikia.nocookie.net/core-keeper/images/a/a2/Beach_Block.png/revision/latest/scale-to-width-down/32 "Beach Blocks")</td></tr><tr><td>5</td><td>![Seashells](https://static.wikia.nocookie.net/core-keeper/images/f/f0/Sea_Shell.png/revision/latest/scale-to-width-down/32 "Seashells")</td><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+| ![Smoldering Chest](https://static.wikia.nocookie.net/core-keeper/images/4/48/Smoldering_Chest.png/revision/latest/scale-to-width-down/32 "Smoldering Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Lava Rock Blocks](https://static.wikia.nocookie.net/core-keeper/images/0/0d/Lava_Rock_Block.png/revision/latest/scale-to-width-down/32 "Lava Rock Blocks")</td></tr><tr><td>2</td><td>![Magma Slime](https://static.wikia.nocookie.net/core-keeper/images/0/0a/Magma_Slime.png/revision/latest/scale-to-width-down/32 "Magma Slime")</td><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+
+## Other Chests
 | Chest  | Recipe | Salvageable |
 | :---: | :---: | :---: |
 | ![Chest](https://static.wikia.nocookie.net/core-keeper/images/b/b3/Chest.png/revision/latest/scale-to-width-down/32 "Chest") | N/A | ✅ |
 | ![Valentine's Chest](https://static.wikia.nocookie.net/core-keeper/images/b/bc/Valentine%27s_Chest.png/revision/latest/scale-to-width-down/32 "Valentine's Chest") | N/A  | ❌ |
 | ![Erie Chest](https://static.wikia.nocookie.net/core-keeper/images/d/d8/Eerie_Chest.png/revision/latest/scale-to-width-down/32 "Erie Chest") | N/A | ❌ |
 | ![Gingerbread Chest](https://static.wikia.nocookie.net/core-keeper/images/4/4d/Gingerbread_House_Chest.png/revision/latest/scale-to-width-down/32 "Gingerbread Chest") | N/A | ❌ |
-| ![Larva Hive Chest](https://static.wikia.nocookie.net/core-keeper/images/a/af/Larva_Hive_Chest.png/revision/latest/scale-to-width-down/32 "Larva Hive Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>5</td><td>![Larva Hive Blocks](https://static.wikia.nocookie.net/core-keeper/images/5/54/Larva_Hive_Block.png/revision/latest/scale-to-width-down/32 "Larva Hive Blocks")</td></tr><tr><td>2</td><td>![Fibers](https://static.wikia.nocookie.net/core-keeper/images/4/45/Fiber.png/revision/latest/scale-to-width-down/32 "Fibers")</td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
-| ![Ancient Chest](https://static.wikia.nocookie.net/core-keeper/images/b/b8/Ancient_Chest.png/revision/latest/scale-to-width-down/32 "Ancient Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>3</td><td>![Metropolis Blocks](https://static.wikia.nocookie.net/core-keeper/images/d/d1/Metropolis_Block.png/revision/latest/scale-to-width-down/32 "Metropolis Blocks")</td></tr><tr><td>2</td><td>![Iron Bars](https://static.wikia.nocookie.net/core-keeper/images/6/6c/Iron_Bar.png/revision/latest/scale-to-width-down/32 "Iron Bars")</td></tr><tr><td>1</td><td>![Ancient Gemstone](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstone")</td></td></tr><tr><td>2</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></td></tr></tbody></table> | ✅ |
-```c#
-/* Copper Chest Modifications:
-         - Change Recipe:
-            - 5 Copper Bars
-            - 5 Wood
-         - Make Chest Salvageable
-         */
-/* Iron Chest Modifications:
-         - Change Recipe:
-            - 5 Iron Bars
-            - 5 Wood
-         - Make Chest Salvageable
-         */
-/* Scarlet Chest Modifications:
-         - Change Recipe:
-            - 5 Scarlet Bars
-            - 5 Wood
-         - Make Chest Salvageable
-         */
-/* Octarine Chest Modifications:
-         - Change Recipe:
-            - 5 Octarine Bars
-            - 5 Coral Wood
-         - Make Chest Salvageable
-         */
-/* Galaxite Chest Modifications:
-         - Change Recipe:
-            - 5 Galaxite Bars
-            - 5 Coral Wood
-         - Make Chest Salvageable
-         */
-/* Solarite Chest Modifications:
-         - Change Recipe:
-            - 5 Solarite Bars
-            - 5 Coral Wood
-         - Make Chest Salvageable
-         */
-/* Ancient Chest Modifications:
-         - Change Recipe:
-            - 3 Metropolis Blocks
-            - 2 Iron Bars
-            - 1 Ancient Gemstone
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Golden Ancient Chest Modifications:
-         - Change Recipe:
-            - 3 Desert Temple Blocks
-            - 2 Golden Bars
-            - 1 Ancient Gemstone
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Alien Chest Modifications:
-         - Change Recipe:
-            - 3 Alien Tech Blocks
-            - 2 Pandorium Bars
-            - 2 Ancient Gemstones
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Cultist Chest Modifications:
-         - Change Recipe:
-            - 3 Fossil Blocks
-            - 5 Pandorium Bars
-            - 1 Ancient Gemstones
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Larva Hive Chest Modifications:
-         - Change Recipe:
-            - 5 Larva Hive Blocks
-            - 2 Fibers
-            - 2 Mechanical Part
-         - Make Chest Salvageable
-         */
-/* Mold Covered Chest Modifications:
-         - Change Recipe:
-            - 5 Mold Blocks
-            - 2 Mold Vessels
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Seashell Chest Modifications:
-         - Change Recipe:
-            - 2 Beach Blocks
-            - 5 Seashells
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-/* Smoldering Chest Modifications:
-         - Change Recipe:
-            - 2 Beach Blocks
-            - 5 Seashells
-            - 2 Mechanical Parts
-         - Make Chest Salvageable
-         */
-```
+| ![Desert Queen Chest](https://static.wikia.nocookie.net/core-keeper/images/d/d8/Desert_Queen_Chest.png/revision/latest/scale-to-width-down/32 "Desert Queen Chest") | Shall Remain a Single-Wide Chest (N/A) | ❌ |
+| ![Desert King Chest](https://static.wikia.nocookie.net/core-keeper/images/6/65/Desert_King_Chest.png/revision/latest/scale-to-width-down/32 "Desert King Chest") | Shall Remain a Single-Wide Chest (N/A) | ❌ |
+| ![Desert Prince Chest](https://static.wikia.nocookie.net/core-keeper/images/0/08/Desert_Prince_Chest.png/revision/latest/scale-to-width-down/32 "Desert Prince Chest") | Shall Remain a Single-Wide Chest (N/A) | ❌ |
 
