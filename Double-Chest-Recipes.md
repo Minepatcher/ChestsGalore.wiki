@@ -1,28 +1,12 @@
+## Slime Bosses
+| Chest  | Recipe | Salvageable |
+| :---: | :---: | :---: |
+| ![Glurch Chest](https://static.wikia.nocookie.net/core-keeper/images/9/94/Glurch_Chest.png/revision/latest/scale-to-width-down/32 "Glurch Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Giant Slime Summoning Idol](https://static.wikia.nocookie.net/core-keeper/images/4/4a/Giant_Slime_Summoning_Idol.png/revision/latest/scale-to-width-down/32 "Giant Slime Summoning Idol")</td></tr><tr><td>5</td><td>![Slime](https://static.wikia.nocookie.net/core-keeper/images/3/38/Slime.png/revision/latest/scale-to-width-down/32 "Slime")</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+| ![King Slime's Chest](https://static.wikia.nocookie.net/core-keeper/images/1/16/King_Slime%27s_Chest.png/revision/latest/scale-to-width-down/32 "King Slime's Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Crown Summoning Idol](https://static.wikia.nocookie.net/core-keeper/images/2/2f/Crown_Summoning_Idol.png/revision/latest/scale-to-width-down/32 "Crown Summoning Idol")</td></tr><tr><td>10</td><td>![Slime](https://static.wikia.nocookie.net/core-keeper/images/3/38/Slime.png/revision/latest/scale-to-width-down/32 "Slime")</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+| ![Ivy's Chest](https://static.wikia.nocookie.net/core-keeper/images/6/67/Ivy%27s_Chest.png/revision/latest/scale-to-width-down/32 "Ivy's Chest") | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Giant Slime Summoning Idol](https://static.wikia.nocookie.net/core-keeper/images/4/4a/Giant_Slime_Summoning_Idol.png/revision/latest/scale-to-width-down/32 "Giant Slime Summoning Idol")</td></tr><tr><td>5</td><td>![Poison Slime](https://static.wikia.nocookie.net/core-keeper/images/4/42/Poison_Slime.png/revision/latest/scale-to-width-down/32 "Poison Slime")</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")</td></tr></tbody></table> | ✅ |
+
+
 ```c#
-/* Glurch Chest Modifications:
-         - Change Recipe:
-            - 1 Slime Boss Summoning Item
-            - 5 Slime
-            - 2 Ancient Gemstone
-            - 4 Mechanical Part
-         - Make Chest Salvageable
-         */
-/* King Slime Chest Modifications:
-         - Change Recipe:
-            - 1 King Slime Boss Summoning Item
-            - 10 Slime
-            - 2 Ancient Gemstone
-            - 4 Mechanical Part
-         - Make Chest Salvageable
-         */
-/* Ivy's Chest Modifications:
-         - Change Recipe:
-            - 1 Slime Boss Summoning Item
-            - 5 Poison Slime
-            - 2 Ancient Gemstone
-            - 4 Mechanical Part
-         - Make Chest Salvageable
-         */
 /* Morpha's Chest Modifications:
          - Change Recipe:
             - 1 Slime Boss Summoning Item
