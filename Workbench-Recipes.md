@@ -24,8 +24,8 @@
 <br>Galaxite Chest</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/e/e4/Solarite_Chest.png/revision/latest/scale-to-width-down/32" alt="Solarite Chest" title="Solarite Chest"/>
-<br>Solarite Chest</td></tr><tr>
-<td align="center">Advanced Chests</td>
+<br>Solarite Chest</td></tr>
+<tr><td align="center">Advanced Chests</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/b/b8/Ancient_Chest.png/revision/latest/scale-to-width-down/32" alt="Ancient Chest" title="Ancient Chest"/>
 <br>Ancient Chest</td>
@@ -37,8 +37,8 @@
 <br>Alien Tech Chest</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/9/95/Cultist_Chest.png/revision/latest/scale-to-width-down/32" alt="Cultist Chest" title="Cultist Chest"/>
-<br>Cultist Chest</td><td></td><td></td></tr><tr>
-<td align="center">Special Chests</td>
+<br>Cultist Chest</td><td></td><td></td></tr>
+<tr><td align="center">Special Chests</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/a/af/Larva_Hive_Chest.png/revision/latest/scale-to-width-down/32" alt="Larva Hive Chest" title="Larva Hive Chest"/>
 <br>Larva Hive Chest</td>
@@ -50,8 +50,7 @@
 <br>Seashell Chest</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/4/48/Smoldering_Chest.png/revision/latest/scale-to-width-down/32" alt="Smoldering Chest" title="Smoldering Chest"/>
-<br>Smoldering Chest</td><td></td><td></td></tr>
-</table>
+<br>Smoldering Chest</td><td></td><td></td></tr></table>
 </details>
 
 | Workbench | Recipe | Salvageable |
@@ -60,27 +59,72 @@
 <details>
 <summary>Can Craft</summary>
 
-```c#
-- Glurch Chest
-- King Slime's Chest
-- Ivy's Chest
-- Morpha's Chest
-- Igneous's Chest
-- Urschleim's Chest
-- Ghorm Chest
-- Hive Mother Chest
-- Haunted Hive Mother Chest
-- Atlantian Worm Chest
-- Colossal Cicada Chest
-- Titan's Chest
-- Golden Titan's Chest
-- Floating Titan's Chest
-- Druidra Chest
-- Crydra Chest
-- Pyrdra Chest
-- Malugaz Chest
-- Core Tech Chest
-```
+<table><tr>
+<td align="center">Slime Bosses</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/9/94/Glurch_Chest.png/revision/latest/scale-to-width-down/32" alt="Glurch Chest" title="Glurch Chest"/>
+<br>Glurch Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/1/16/King_Slime%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="King Slime's Chest" title="King Slime's Chest"/>
+<br>King Slime's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/6/67/Ivy%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="Ivy's Chest" title="Ivy's Chest"/>
+<br>Ivy's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/a/a9/Morpha%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="Morpha's Chest" title="Morpha's Chest"/>
+<br>Morpha's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/5/57/Igneous%27_Chest.png/revision/latest/scale-to-width-down/32" alt="Igneous's Chest" title="Igneous's Chest"/>
+<br>Igneous's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/0/07/Urschleims_Chest.png/revision/latest/scale-to-width-down/32" alt="Urschleims Chest" title="Urschleims Chest"/>
+<br>Urschleims Chest</td></tr>
+<tr><td align="center">Insect Bosses</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/5/52/Ghorm_Chest.png/revision/latest/scale-to-width-down/32" alt="Ghorm Chest" title="Ghorm Chest"/>
+<br>Ghorm Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/9/94/Hive_Mother_Chest.png/revision/latest/scale-to-width-down/32" alt="Hive Mother Chest" title="Hive Mother Chest"/>
+<br>Hive Mother Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/5/5d/Haunted_Hive_Mother_Chest.png/revision/latest/scale-to-width-down/32" alt="Haunted Hive Mother Chest" title="Haunted Hive Mother Chest"/>
+<br>Haunted Hive Mother Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e5/Atlantean_Worm_Chest.png/revision/latest/scale-to-width-down/32" alt="Atlantian Worm Chest" title="Atlantian Worm Chest"/>
+<br>Atlantian Worm Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/5/58/Colossal_Cicada_Chest.png/revision/latest/scale-to-width-down/32" alt="Colossal Cicada Chest" title="Colossal Cicada Chest"/>
+<br>Colossal Cicada Chest</td>
+<td></td></tr>
+<tr><td align="center">Titan Bosses</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/b/bd/Titan%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="Titan's Chest" title="Titan's Chest"/>
+<br>Titan's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/d/d3/Golden_Titan%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="Golden Titan's Chest" title="Golden Titan's Chest"/>
+<br>Golden Titan's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/4/48/Floating_Titan%27s_Chest.png/revision/latest/scale-to-width-down/32" alt="Floating Titan's Chest" title="Floating Titan's Chest"/>
+<br>Floating Titan's Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/f/f3/Druidra_Chest.png/revision/latest/scale-to-width-down/32" alt="Druidra Chest" title="Druidra Chest"/>
+<br>Druidra Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/a/a8/Crydra_Chest.png/revision/latest/scale-to-width-down/32" alt="Crydra Chest" title="Crydra Chest"/>
+<br>Crydra Chest</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/b/b9/Pyrdra_Chest.png/revision/latest/scale-to-width-down/32" alt="Pyrdra Chest" title="Pyrdra Chest"/>
+<br>Pyrdra Chest</td></tr>
+<tr><td align="center">Caveling Bosses</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/5/5d/Malugaz_Chest.png/revision/latest/scale-to-width-down/32" alt="Malugaz Chest" title="Malugaz Chest"/>
+<br>Malugaz Chest</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td align="center">Core Bosses</td>
+<td align="center">
+<img src="https://static.wikia.nocookie.net/core-keeper/images/2/25/Core_Tech_Chest.png/revision/latest/scale-to-width-down/32" alt="Core Tech Chest" title="Core Tech Chest"/>
+<br>Core Tech Chest</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
 </details>
 
 | Workbench | Recipe | Salvageable |
@@ -89,7 +133,9 @@
 <details>
 <summary>Can Craft</summary>
 
-<table><tr><td align="center">
+<table><tr>
+<td align="center">Magic Chests</td>
+<td align="center">
 <img height=32 src="https://github.com/user-attachments/assets/38d80b2e-da91-4778-9db4-0f07af4a2593" alt="Magic Chest" title="Magic Chest"/>
 <br>Magic Chest</td></tr></table>
 </details>
