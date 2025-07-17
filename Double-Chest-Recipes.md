@@ -20,58 +20,12 @@
 ## Titan Bosses
 | Chest  | Recipe | Salvageable |
 | :---: | :---: | :---: |
-| ![Colossal Cicada Chest](https://static.wikia.nocookie.net/core-keeper/images/5/58/Colossal_Cicada_Chest.png/revision/latest/scale-to-width-down/32 "Colossal Cicada Chest")<br>Colossal Cicada<br>Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Corrupted Sap](https://static.wikia.nocookie.net/core-keeper/images/a/a8/Corrupted_Sap.png/revision/latest/scale-to-width-down/32 "Corrupted Sap")<br>Corrupted Sap</td></tr><tr><td>10</td><td>![Blasting Dung](https://static.wikia.nocookie.net/core-keeper/images/4/4b/Blasting_Dung.png/revision/latest/scale-to-width-down/32 "Blasting Dung")<br>Blasting Dung</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
-
-```c#
-/* Titan's Chest Modifications:
-        - Change Recipe:
-           - 1 Thumper
-           - 5 Ancient Feather
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-/* Golden Titan's Chest Modifications:
-        - Change Recipe:
-           - 1 Large Golden Egg
-           - 5 Ancient Feather
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-/* Floating Titan's Chest Modifications:
-        - Change Recipe:
-           - 1 Expert Lure
-           - 5 Glowing Bait
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-/* Druidra's Chest Modifications:
-        - Change Recipe:
-           - 1 Wind Organ of Wilderness
-           - 5 Jungle Emerald
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-/* Crydra's Chest Modifications:
-        - Change Recipe:
-           - 1 Wind Organ of Ice
-           - 5 Ocean Sapphire
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-/* Pyrdra's Chest Modifications:
-        - Change Recipe:
-           - 1 Wind Organ of Fire
-           - 5 Desert Ruby
-           - 2 Ancient Gemstone
-           - 4 Mechanical Part
-        - Make Chest Salvageable
-        */
-```
+| ![Titan's Chest](https://static.wikia.nocookie.net/core-keeper/images/b/bd/Titan%27s_Chest.png/revision/latest/scale-to-width-down/32 "Titan's Chest")<br>Titan's Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Thumper](https://static.wikia.nocookie.net/core-keeper/images/8/81/Thumper.png/revision/latest/scale-to-width-down/32 "Thumper")<br>Thumper</td></tr><tr><td>5</td><td>![Ancient Feather](https://static.wikia.nocookie.net/core-keeper/images/1/17/Ancient_Feather.png/revision/latest/scale-to-width-down/32 "Ancient Feather")<br>Ancient Feather</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
+| ![Golden Titan's Chest](https://static.wikia.nocookie.net/core-keeper/images/d/d3/Golden_Titan%27s_Chest.png/revision/latest/scale-to-width-down/32 "Golden Titan's Chest")<br>Golden Titan's<br>Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Large Golden Egg](https://static.wikia.nocookie.net/core-keeper/images/4/4a/Large_Golden_Egg.png/revision/latest/scale-to-width-down/32 "Large Golden Egg")<br>Large Golden Egg</td></tr><tr><td>5</td><td>![Ancient Feather](https://static.wikia.nocookie.net/core-keeper/images/1/17/Ancient_Feather.png/revision/latest/scale-to-width-down/32 "Ancient Feather")<br>Ancient Feather</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
+| ![Floating Titan's Chest](https://static.wikia.nocookie.net/core-keeper/images/4/48/Floating_Titan%27s_Chest.png/revision/latest/scale-to-width-down/32 "Floating Titan's Chest")<br>Floating Titan's<br>Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Expert Lure](https://static.wikia.nocookie.net/core-keeper/images/b/b6/Expert_Lure.png/revision/latest/scale-to-width-down/32 "Expert Lure")<br>Expert Lure</td></tr><tr><td>5</td><td>![Glowing Bait](https://static.wikia.nocookie.net/core-keeper/images/9/9c/Glowing_Bait.png/revision/latest/scale-to-width-down/32 "Glowing Bait")<br>Glowing Bait</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
+| ![Druidra Chest](https://static.wikia.nocookie.net/core-keeper/images/f/f3/Druidra_Chest.png/revision/latest/scale-to-width-down/32 "Druidra Chest")<br>Druidra Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Wind Organ of Wilderness](https://static.wikia.nocookie.net/core-keeper/images/5/57/Wind_Organ_of_Wilderness.png/revision/latest/scale-to-width-down/32 "Wind Organ of Wilderness")<br>Wind Organ of<br>Wilderness</td></tr><tr><td>5</td><td>![Jungle Emerald](https://static.wikia.nocookie.net/core-keeper/images/8/83/Jungle_Emerald.png/revision/latest/scale-to-width-down/32 "Jungle Emerald")<br>Jungle Emerald</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
+| ![Crydra Chest](https://static.wikia.nocookie.net/core-keeper/images/a/a8/Crydra_Chest.png/revision/latest/scale-to-width-down/32 "Crydra Chest")<br>Crydra Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Wind Organ of Ice](https://static.wikia.nocookie.net/core-keeper/images/f/fc/Wind_Organ_of_Ice.png/revision/latest/scale-to-width-down/32 "Wind Organ of Ice")<br>Wind Organ of Ice</td></tr><tr><td>5</td><td>![Ocean Sapphire](https://static.wikia.nocookie.net/core-keeper/images/9/96/Ocean_Sapphire.png/revision/latest/scale-to-width-down/32 "Ocean Sapphire")<br>Ocean Sapphire</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
+| ![Pyrdra Chest](https://static.wikia.nocookie.net/core-keeper/images/b/b9/Pyrdra_Chest.png/revision/latest/scale-to-width-down/32 "Pyrdra Chest")<br>Pyrdra Chest | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>1</td><td>![Wind Organ of Fire](https://static.wikia.nocookie.net/core-keeper/images/1/17/Wind_Organ_of_Fire.png/revision/latest/scale-to-width-down/32 "Wind Organ of Fire")<br>Wind Organ of Fire</td></tr><tr><td>5</td><td>![Desert Ruby](https://static.wikia.nocookie.net/core-keeper/images/2/27/Desert_Ruby.png/revision/latest/scale-to-width-down/32 "Desert Ruby")<br>Desert Ruby</td></tr><tr><td>2</td><td>![Ancient Gemstones](https://static.wikia.nocookie.net/core-keeper/images/6/61/Ancient_Gemstone.png/revision/latest/scale-to-width-down/32 "Ancient Gemstones")<br>Ancient Gemstones</td></tr><tr><td>4</td><td>![Mechanical Parts](https://static.wikia.nocookie.net/core-keeper/images/a/aa/Mechanical_Part.png/revision/latest/scale-to-width-down/32 "Mechanical Parts")<br>Mechanical Parts</td></tr></tbody></table> | ✅ |
 
 ## Caveling Bosses
 | Chest  | Recipe | Salvageable |
