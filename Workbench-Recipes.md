@@ -91,7 +91,7 @@
 <img src="https://static.wikia.nocookie.net/core-keeper/images/5/52/Ghorm_Chest.png" alt="Ghorm Chest" title="Ghorm Chest" width="32" height="32"/>
 <br>Ghorm Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/9/94/Hive_Mother_Chest.png" alt="Hive Mother Chest" title="Hive Mother Chest" width="32" height="32"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/9/94/Hive_Mother_Chest.png/revision/latest" alt="Hive Mother Chest" title="Hive Mother Chest" width="32" height="32"/>
 <br>Hive Mother Chest</td>
 <td align="center">
 <img src="https://static.wikia.nocookie.net/core-keeper/images/5/5d/Haunted_Hive_Mother_Chest.png" alt="Haunted Hive Mother Chest" title="Haunted Hive Mother Chest" width="32" height="32"/>
