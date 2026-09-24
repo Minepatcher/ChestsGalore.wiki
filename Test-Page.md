@@ -1,1 +1,0 @@
-![Profane Override](https://corekeeper.atma.gg/english/images/7/7a/Relucite_Bar.png "Profane Override")
