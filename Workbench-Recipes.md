@@ -1,6 +1,6 @@
-| Workbench | Recipe | Salvageable |
-| :---: | :---: | :---: |
-| <img height=32 src="https://github.com/user-attachments/assets/69b6ad71-fbf5-49df-8e64-8ac7e3eb3436" alt="Chest Workbench" title="Chest Workbench"/><br>Chest Workbench | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>25</td><td>![Wood](https://static.wikia.nocookie.net/core-keeper/images/d/df/Wood.png/revision/latest/scale-to-width-down/32 "Wood")<br>Wood</td></tr></tbody></table> | ✅ |
+|                                                                                      Workbench                                                                                       |                                                                                                                        Recipe                                                                                                                         | Salvageable |
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------:|
+| <img alt="Chest Workbench" height="32" src="https://github.com/user-attachments/assets/69b6ad71-fbf5-49df-8e64-8ac7e3eb3436" title="Chest Workbench" width="32"/><br>Chest Workbench | <table><thead><tr><th>Amount</th><th>Item</th></tr></thead><tbody><tr><td>25</td><td><img alt="Wood" height="32" src="https://static.wikia.nocookie.net/core-keeper/images/d/df/Wood.png" title="Wood" width="32"/><br>Wood</td></tr></tbody></table> |      ✅      |
 
 <details>
 <summary>Can Craft</summary>
@@ -8,48 +8,59 @@
 <table><tr>
 <td align="center">Basic Chests</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e7/Copper_Chest.png/revision/latest/scale-to-width-down/32" alt="Copper Chest" title="Copper Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e7/Copper_Chest.png" alt="Copper Chest" title="Copper Chest" width="32" height="32"/>
 <br>Copper Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/1/10/Iron_Chest.png/revision/latest/scale-to-width-down/32" alt="Iron Chest" title="Iron Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/1/10/Iron_Chest.png" alt="Iron Chest" title="Iron Chest" width="32" height="32"/>
 <br>Iron Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e4/Scarlet_Chest.png/revision/latest/scale-to-width-down/32" alt="Scarlet Chest" title="Scarlet Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e4/Scarlet_Chest.png" alt="Scarlet Chest" title="Scarlet Chest" width="32" height="32"/>
 <br>Scarlet Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/7/77/Octarine_Chest.png/revision/latest/scale-to-width-down/32" alt="Octarine Chest" title="Octarine Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/7/77/Octarine_Chest.png" alt="Octarine Chest" title="Octarine Chest" width="32" height="32"/>
 <br>Octarine Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/7/7b/Galaxite_Chest.png/revision/latest/scale-to-width-down/32" alt="Galaxite Chest" title="Galaxite Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/7/7b/Galaxite_Chest.png" alt="Galaxite Chest" title="Galaxite Chest" width="32" height="32"/>
 <br>Galaxite Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e4/Solarite_Chest.png/revision/latest/scale-to-width-down/32" alt="Solarite Chest" title="Solarite Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/e/e4/Solarite_Chest.png" alt="Solarite Chest" title="Solarite Chest" width="32" height="32"/>
 <br>Solarite Chest</td></tr>
+<td align="center">Basic Chests</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fbe168c0-a9c6-4622-bb9c-dbd66f1fab6f" alt="Relucite Chest" title="Relucite Chest" width="32" height="32"/>
+<br>Relucite Chest</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/05457408-dc4a-4c42-aa98-783ef2a4a570" alt="Plain Chest" title="Plain Chest" width="32" height="32"/>
+<br>Plain Chest</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td></tr>
 <tr><td align="center">Advanced Chests</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/b/b8/Ancient_Chest.png/revision/latest/scale-to-width-down/32" alt="Ancient Chest" title="Ancient Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/b/b8/Ancient_Chest.png" alt="Ancient Chest" title="Ancient Chest" width="32" height="32"/>
 <br>Ancient Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/a/a6/Golden_Ancient_Chest.png/revision/latest/scale-to-width-down/32" alt="Golden Ancient Chest" title="Golden Ancient Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/a/a6/Golden_Ancient_Chest.png" alt="Golden Ancient Chest" title="Golden Ancient Chest" width="32" height="32"/>
 <br>Golden Ancient Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/0/00/Alien_Tech_Chest.png/revision/latest/scale-to-width-down/32" alt="Alien Tech Chest" title="Alien Tech Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/0/00/Alien_Tech_Chest.png" alt="Alien Tech Chest" title="Alien Tech Chest" width="32" height="32"/>
 <br>Alien Tech Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/9/95/Cultist_Chest.png/revision/latest/scale-to-width-down/32" alt="Cultist Chest" title="Cultist Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/9/95/Cultist_Chest.png" alt="Cultist Chest" title="Cultist Chest" width="32" height="32"/>
 <br>Cultist Chest</td><td></td><td></td></tr>
 <tr><td align="center">Special Chests</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/a/af/Larva_Hive_Chest.png/revision/latest/scale-to-width-down/32" alt="Larva Hive Chest" title="Larva Hive Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/a/af/Larva_Hive_Chest.png" alt="Larva Hive Chest" title="Larva Hive Chest" width="32" height="32"/>
 <br>Larva Hive Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/1/1c/Mold_Covered_Chest.png/revision/latest/scale-to-width-down/32" alt="Mold Covered Chest" title="Mold Covered Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/1/1c/Mold_Covered_Chest.png" alt="Mold Covered Chest" title="Mold Covered Chest" width="32" height="32"/>
 <br>Mold Covered Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/9/9f/Seashell_Chest.png/revision/latest/scale-to-width-down/32" alt="Seashell Chest" title="Seashell Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/9/9f/Seashell_Chest.png" alt="Seashell Chest" title="Seashell Chest" width="32" height="32"/>
 <br>Seashell Chest</td>
 <td align="center">
-<img src="https://static.wikia.nocookie.net/core-keeper/images/4/48/Smoldering_Chest.png/revision/latest/scale-to-width-down/32" alt="Smoldering Chest" title="Smoldering Chest"/>
+<img src="https://static.wikia.nocookie.net/core-keeper/images/4/48/Smoldering_Chest.png" alt="Smoldering Chest" title="Smoldering Chest" width="32" height="32"/>
 <br>Smoldering Chest</td><td></td><td></td></tr></table>
 </details>
 
